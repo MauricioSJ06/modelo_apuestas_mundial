@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+httpx
+pandas
+scipy
+apscheduler
+jinja2
+python-dotenv
+beautifulsoup4
+lxml
+aiosqlite
+aiofiles
+numpy
